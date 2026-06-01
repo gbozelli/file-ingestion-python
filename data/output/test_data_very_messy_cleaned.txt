@@ -1,0 +1,20 @@
+não usável | João Silva | não usável | não usável
+não usável | Rua A, 123 - São | não usável | SP
+não usável | não usável | joao@email.com | não usável
+não usável | não usável | não usável | SP
+Maria Santos | Avenida B, 456, | maria.santos@gmail.com | RJ
+não usável | data_inicio: 2020 | não usável | não usável
+não usável | Pedro Oliveira // // Rua D, 101 // | pedro@yahoo.com.br | MG
+Ana Costa | Ana Costa, Travessa C, 789, , , CPF | ana.costa@email.com | BA
+xxxxx | estranho | não usável | não usável
+não usável | Rafael Mendes | | São | rafael@outlook.com | SP
+Roberto Santos | Rua da Paz 202 | roberto@email.com | RS
+não usável | Fernanda Lima | não usável | não usável
+não usável | não usável | fernanda@email.com | não usável
+não usável | Avenida Principal 303 | não usável | não usável
+não usável | não usável | não usável | DF
+não usável | id_cliente: 12345 | não usável | não usável
+não usável | lucas | não usável | não usável
+não usável | não usável | lucas.santos@email.com | não usável
+não usável | Rua Central 404 | não usável | não usável
+não usável | não usável | não usável | MG

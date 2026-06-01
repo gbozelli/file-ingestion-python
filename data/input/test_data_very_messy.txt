@@ -1,0 +1,28 @@
+João Silva
+Rua A, 123 - São Paulo
+joao@email.com
+SP
+
+Maria Santos  |  maria.santos@gmail.com  |  Avenida B, 456, RJ
+data_inicio: 2020
+
+Pedro Oliveira  //  pedro@yahoo.com.br  //  Rua D, 101  //  MG
+
+Ana Costa, Travessa C, 789, BA, ana.costa@email.com, CPF: 123.456.789-00
+
+xxxxx | lixo | dados_ruins | estranho |
+
+Rafael Mendes | rafael@outlook.com | São Paulo
+
+Roberto Santos | Rua da Paz 202 | roberto@email.com | RS | telefone: 11999999999
+
+Fernanda Lima
+fernanda@email.com
+Avenida Principal 303
+DF
+id_cliente: 12345
+
+lucas
+lucas.santos@email.com
+Rua Central 404
+MG

@@ -1,0 +1,7 @@
+line_num,input_line,output_line,name_status,address_status,email_status,state_status,record_usable
+1,nome | endereço | email | estado | telefone | outros,não usável | nome | endereço | email | estado | telefone | outros | não usável |,inválido,válido,inválido,inválido,não
+2,João da Silva | Rua das Flores 123 | joao.silva@email.com | SP | 11999999999 | l,João da Silva | Rua das Flores 123 | joao.silva@email.com | SP,válido,válido,válido,válido,sim
+3,Maria dos Santos | Av Paulista 456 | maria.santos@email.com | RJ | 21999999999 |,Maria dos Santos | Av Paulista 456 | maria.santos@email.com | RJ,válido,válido,válido,válido,sim
+4,Pedro Oliveira | Rua Central 789 | pedro.oliveira@email.com | MG | 31999999999 |,Pedro Oliveira | Rua Central 789 | pedro.oliveira@email.com | MG,válido,válido,válido,válido,sim
+5,Ana Paula Costa | ana.costa@email.com | BA | lixo4,Ana Paula Costa | Ana Paula Costa | | | lixo4 | ana.costa@email.com | BA,válido,válido,válido,válido,sim
+6,Carlos Mendes | Rua da Paz 202 | carlos@email.com | RS | 51999999999 | lixo5,Carlos Mendes | Rua da Paz 202 | carlos@email.com | RS,válido,válido,válido,válido,sim

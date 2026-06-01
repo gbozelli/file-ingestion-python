@@ -1,0 +1,6 @@
+line_num,input_line,output_line,name_status,address_status,email_status,state_status,record_usable
+1,"João Silva | Rua A, 123 | joao@email.com | SP","João Silva | Rua A, 123 | joao@email.com | SP",válido,válido,válido,válido,sim
+2,"Maria Santos | Avenida B, 456 | maria.santos@gmail.com | RJ","Maria Santos | Avenida B, 456 | maria.santos@gmail.com | RJ",válido,válido,válido,válido,sim
+3,Pedro Oliveira | não usável | pedro@yahoo.com.br | MG,não usável | Pedro Oliveira | não usável | | | pedro@yahoo.com.br | MG,inválido,válido,válido,válido,sim
+4,"Ana Costa | Travessa C, 789 | não usável | BA | data_irrelevante","Ana Costa | Travessa C, 789 | não usável | BA",válido,válido,inválido,válido,sim
+5,"Carlos Pereira | Rua D, 101 | carlos.pereira@outlook.com | RS","Carlos Pereira | Rua D, 101 | carlos.pereira@outlook.com | RS",válido,válido,válido,válido,sim

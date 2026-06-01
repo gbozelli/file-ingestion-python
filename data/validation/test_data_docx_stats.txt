@@ -1,0 +1,8 @@
+ESTATÍSTICAS DO PROCESSAMENTO
+======================================================================
+
+Arquivo de entrada: /home/bozelli/file-ingestion-python/data/input/test_data_docx.docx
+Linhas totais: 6
+Registros completamente válidos: 5
+Registros parcialmente válidos: 1
+Registros inválidos: 0

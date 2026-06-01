@@ -1,0 +1,7 @@
+line_num,input_line,output_line,name_status,address_status,email_status,state_status,record_usable
+1,nome | endereço | email | estado | data_nascimento | estado_civil,não usável | nome | endereço | email | estado | data_nascimento | estado_civil |,inválido,válido,inválido,inválido,não
+2,João da Silva | Rua das Flores 123 | joao.silva@email.com | SP | 15/01/1990 | ca,João da Silva | Rua das Flores 123 | joao.silva@email.com | SP,válido,válido,válido,válido,sim
+3,Maria dos Santos | Av Paulista 456 | maria.santos@email.com | RJ | 22/03/1985 | ,Maria dos Santos | Av Paulista 456 | maria.santos@email.com | RJ,válido,válido,válido,válido,sim
+4,Pedro Oliveira | Rua Central 789 | pedro.oliveira@email.com | MG | 10/06/1992 | ,Pedro Oliveira | Rua Central 789 | pedro.oliveira@email.com | MG,válido,válido,válido,válido,sim
+5,Ana Paula Costa | Travessa Principal 101 | ana.costa@email.com | BA | 05/12/1988,Ana Paula Costa | Travessa Principal 101 | ana.costa@email.com | BA,válido,válido,válido,válido,sim
+6,Carlos Mendes Pereira | Rua da Paz 202 | carlos@email.com | RS | 30/07/1995 | so,Carlos Mendes Pereira | Rua da Paz 202 | carlos@email.com | RS,válido,válido,válido,válido,sim

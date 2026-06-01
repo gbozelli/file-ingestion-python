@@ -1,0 +1,5 @@
+João Silva | Rua A, 123 | joao@email.com | SP
+Maria Santos | Avenida B, 456 | maria.santos@gmail.com | RJ
+Pedro Oliveira | não usável | pedro@yahoo.com.br | MG
+Ana Costa | Travessa C, 789 | não usável | BA | data_irrelevante
+Carlos Pereira | Rua D, 101 | carlos.pereira@outlook.com | RS

@@ -1,0 +1,6 @@
+não usável | nome | endereço | email | estado | data_nascimento | estado_civil | não usável | não usável
+João da Silva | Rua das Flores 123 | joao.silva@email.com | SP
+Maria dos Santos | Av Paulista 456 | maria.santos@email.com | RJ
+Pedro Oliveira | Rua Central 789 | pedro.oliveira@email.com | MG
+Ana Paula Costa | Travessa Principal 101 | ana.costa@email.com | BA
+Carlos Mendes Pereira | Rua da Paz 202 | carlos@email.com | RS

@@ -1,0 +1,8 @@
+ESTATÍSTICAS DO PROCESSAMENTO
+======================================================================
+
+Arquivo de entrada: /home/bozelli/file-ingestion-python/data/input/test_data_very_messy.txt
+Linhas totais: 20
+Registros completamente válidos: 5
+Registros parcialmente válidos: 15
+Registros inválidos: 0
